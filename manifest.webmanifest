@@ -1,0 +1,22 @@
+{
+  "name": "TFI Asset Import",
+  "short_name": "TFI Assets",
+  "description": "Data entry and CSV export for the TFI Asset Import template.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1b29",
+  "theme_color": "#006838",
+  "icons": [
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
